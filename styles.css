@@ -1,29 +1,38 @@
+html, body {
+	margin: 0;
+	padding: 0;
+}
+
 nav a {
-  text-decoration: none;
-  padding: 0.5rem 1rem;
+	text-decoration: none;
+	padding: 0.5rem 1rem;
 }
 
 nav a[aria-current="page"] {
-  font-weight: bold;
-  border-bottom: 2px solid currentColor;
+	font-weight: bold;
+	border-bottom: 2px solid currentColor;
 }
 
 header {
-  height: 8vw;
-  background-color: brown;
+	height: 16vh;
+	margin: 0px;
+	padding: 0;
+	background-color: brown;
 }
 
 #titulo {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
 }
 
 #navegacion {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  font-size: 25px;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	font-size: 25px;
 }
 
-
+body {
+	background-color: green;
+}
