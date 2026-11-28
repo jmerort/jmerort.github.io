@@ -14,16 +14,27 @@ nav a[aria-current="page"] {
 }
 
 header {
-	height: 16vh;
+	height: 20vh;
 	margin: 0px;
 	padding: 0;
-	background-color: brown;
+	background-color: #3c7d14;
 }
 
 #titulo {
 	display: flex;
 	flex-direction: row;
 	justify-content: center;
+
+}
+
+#div_nombre {
+	display:flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+#retrato {
+	border-radius: 300%;
 }
 
 #navegacion {
@@ -34,7 +45,7 @@ header {
 }
 
 body {
-	background-color: green;
+	background-color: #6db83e;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
